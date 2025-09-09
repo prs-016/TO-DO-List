@@ -6,23 +6,56 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Todoloo</title>
     <link rel="stylesheet" href="src/styles.css">
+    <link rel="icon" href = "./images/favicon.svg">
 </head>
 <body>
     <header>
         <div class="container">
             <div class="nav-wrapper">
-                <h1 class="acc-clr fw-700 fs-600">Todoloo</h1>
+                <h1 class="acc-clr fw-700 fs-700">Todoloo</h1>
                 <h2 class="sec-clr fw-700 fs-400">-because tasks shouldn’t take forever.</h2>
                 <nav>
                     <ul class="list">
                         <li><a href="#">Home</a></li>
                         <li><a href="#">Login</a></li>
                         <li><button class="button">Sign Up</button></li>
+                        <li><button id="toggleTheme">🌙 Toggle Theme</button></li>
                     </ul>
                 </nav>
             </div>
         </div>
     </header>
+    <main>
+        <div class="sidebar">
+            <div class ="Home">Home</div>
+            <div class ="Today">Today</div>
+            <div class ="Tomorrow">Tomorrow</div>
+            <div class ="Week">Week</div>
+            <div class = "Project">Project
+                <div class ="Work">Work</div>
+                <div class ="Gym">Gym</div>
+                <div class ="Study">Study</div>
+            </div>
+            <div class="Add">
+                +
+            </div>
+        </div>
+        <div class = "display">
+            <div class="card">
+                <div class="container">
+                    <label for="checkbox">
+                        <div class="text">Done?</div>
+                        <input type="checkbox"  id="checkbox" value="yes">
+                    </label>
+                </div>
+                <div class ="textentry">Eg: Get Dressed</div>
+                <div class ="details">Details</div>
+                <div class ="datedue">Date Due:</div>
+                <button class="edit-button">Edit</button>
+                <button class="delete-button">Delete</button>
+            </div>
+        </div>
+    </main>
     <script src="src/script.js"></script>
 </body>
 </html>
